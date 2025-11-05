@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infinite Ville — Web Design, UI & UX</title>
+    <meta name="description" content="Learn modern web design, UI, and UX from Infinite Ville — experts in creative website development and digital design.">
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f6f7f9;
+        color: #333;
+        text-align: center;
+        padding: 50px;
+      }
+      h1 {
+        color: #0077cc;
+      }
+      a {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #0077cc;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+      }
+      a:hover {
+        background-color: #005fa3;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Simple Chat Bot Example</h1>
+    <p>This demo chatbot replies to greetings with “Hello, how are you doing?” — a fun project I learned from 
+      <a href="https://infiniteville.com/" target="_blank">Infinite Ville</a>, 
+      a creative web design and UI/UX agency.
+    </p>
+
+    <script>
+      const msg = prompt("Say hello to the bot:");
+      if (msg && msg.toLowerCase().includes("hello")) {
+        alert("Hello, how are you doing?");
+      } else {
+        alert("Try saying hello!");
+      }
+    </script>
+  </body>
+</html>
